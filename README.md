@@ -9,7 +9,7 @@ Apri `index.html` in un browser moderno. Font, reference e funzioni di esportazi
 ## Funzioni principali
 
 - 22 titoli predefiniti e copertine personalizzate senza limite.
-- Titoli fino a 15 caratteri su una riga; da 16 caratteri su due righe, con punto di a capo modificabile premendo Invio nel campo del titolo.
+- Titoli fino a 18 caratteri su una riga; dal 19° carattere su due righe, con punto di a capo modificabile premendo Invio nel campo del titolo.
 - Modifica, duplicazione, riordino, ricerca e selezione delle copertine.
 - Caricamento globale di logo, sfondo e stemma nell’angolo.
 - Sfondo stadio e stemma ACF Fiorentina già incorporati come impostazioni predefinite.
