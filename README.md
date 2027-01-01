@@ -11,6 +11,7 @@ Apri `index.html` in un browser moderno. Font, reference e funzioni di esportazi
 - 22 titoli predefiniti e copertine personalizzate senza limite.
 - Titoli fino a 18 caratteri su una riga; dal 19° carattere su due righe, con punto di a capo modificabile premendo Invio nel campo del titolo.
 - Sezione Copertine viola con sfondo tifosi incorporato, titolo Bold e fino a sei righe secondarie Regular; le copertine viola sono incluse nello ZIP esportato.
+- Selettore per passare tra copertine classiche e viola; con sei scritte secondarie il titolo sale e le scritte mantengono la stessa dimensione.
 - Modifica, duplicazione, riordino, ricerca e selezione delle copertine.
 - Caricamento globale di logo, sfondo e stemma nell’angolo.
 - Sfondo stadio e stemma ACF Fiorentina già incorporati come impostazioni predefinite.
